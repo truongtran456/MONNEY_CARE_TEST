@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_transactions">
+
+    <fragment
+        android:id="@+id/nav_transactions"
+        android:name="com.example.monney_care.presentation.transaction.TransactionFragment"
+        android:label="fragment_transaction"
+        tools:layout="@layout/fragment_transaction" />
+    <fragment
+        android:id="@+id/nav_wallet"
+        android:name="com.example.monney_care.presentation.wallet.WalletFragment"
+        android:label="fragment_wallet"
+        tools:layout="@layout/fragment_wallet" />
+    <fragment
+        android:id="@+id/nav_statistics"
+        android:name="com.example.monney_care.presentation.report.ReportFragment"
+        android:label="fragment_report"
+        tools:layout="@layout/fragment_report" />
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.monney_care.presentation.settings.SettingFragment"
+        android:label="fragment_setting"
+        tools:layout="@layout/fragment_setting" />
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.example.monney_care.presentation.category.CategoryFragment"
+        android:label="Quản lý danh mục"
+        tools:layout="@layout/fragment_category" />
+</navigation>
